@@ -2,6 +2,7 @@
 * [Changing Prices](https://github.com/sdsc/itss-srv/wiki/Basic-Maintenace#changing-prices)
 * [Changing Names of Services](https://github.com/sdsc/itss-srv/wiki/Basic-Maintenace#changing-names-of-services)
 * [Changing On-Hover Service Descriptions](https://github.com/sdsc/itss-srv/wiki/Basic-Maintenace#changing-on-hover-service-descriptions)
+
 ---
 
 ### Changing Prices
