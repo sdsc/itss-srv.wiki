@@ -1,7 +1,7 @@
 ## Table of Contents
 * [Changing Prices](https://github.com/sdsc/itss-srv/wiki/Basic-Maintenace#changing-prices)
-* [Changing Names of Services](https://github.com/sdsc/itss-srv/wiki/Basic-Maintenace/#Changing_Names_of_Services)
-* [Changing On-Hover Service Descriptions](https://github.com/sdsc/itss-srv/wiki/Basic-Maintenace/)
+* [Changing Names of Services](https://github.com/sdsc/itss-srv/wiki/Basic-Maintenace#changing-names-of-services)
+* [Changing On-Hover Service Descriptions](https://github.com/sdsc/itss-srv/wiki/Basic-Maintenace#changing-on-hover-service-descriptions)
 ---
 
 ### Changing Prices
