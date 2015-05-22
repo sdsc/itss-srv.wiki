@@ -1,5 +1,10 @@
 ## Table of Contents
+* [Changing Prices](https://github.com/sdsc/itss-srv/wiki/Basic-Maintenace/#Changing_Prices)
+* [Changing Names of Services](https://github.com/sdsc/itss-srv/wiki/Basic-Maintenace/#Changing_Names_of_Services)
+* [Changing On-Hover Service Descriptions](https://github.com/sdsc/itss-srv/wiki/Basic-Maintenace/)
+---
 
+### Changing Prices
 * **I want to change the prices/names of current services?** 
 
 You should edit the **js/functions.js** and **index.php** files. 
