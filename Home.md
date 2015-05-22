@@ -39,4 +39,4 @@ The on hover descriptions are near the top of the file. Simply edit the descript
 
 You should edit the **index.php** and **functions.js** files. 
 
-Please refer to the [Adding a New Service](github.com) Wiki page to learn more.
+Please refer to the [Adding a New Service](https://github.com/sdsc/itss-srv/wiki/Adding-a-New-Service) Wiki page to learn more.
