@@ -1,4 +1,4 @@
-# Which file should I edit if...
+## Table of Contents
 
 * **I want to change the prices/names of current services?** 
 
