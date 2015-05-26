@@ -11,7 +11,7 @@ The structure of the files looks a little something like this:
     ... global.css
     /js
       ... begin.js
-    ... functions.js
+      ... functions.js
      /images
 ...              various image files
 ```
@@ -19,5 +19,7 @@ The structure of the files looks a little something like this:
 The first file, index.php, takes care of displaying the initial products and the logo of the page. 
 
 If you ever wanted to change the style of the page, go into the css folder and edit the globals.css file. 
+Each of the products are wrapped in a div element, with the 
 
-The js folder is where all of the js files are found. This is where all of the magic happens. Almost always, this file should be open for quick editing. 
+The js folder is where all of the js files are found. This is where all of the magic happens. Almost always, this file should be open for quick editing. This is the file that you should be editing if you need to change any prices or add any table rows. 
+
