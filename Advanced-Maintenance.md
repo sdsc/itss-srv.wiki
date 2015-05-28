@@ -76,3 +76,6 @@ Like we did in index.php, we are going to be adding new service prices and names
 
 **Step 4.**
 In **js/functions.js**, please find all of these fields at the top of the file and add the price and the service name. 
+
+**Step 5.**
+Okay, now we are at the trickiest part. 
