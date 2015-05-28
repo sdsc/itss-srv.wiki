@@ -71,3 +71,8 @@ Copy and paste the following code:
 Now, in the `addProduct('SERVICE_CODE')` line, please replace `SERVICE_CODE` with a unique code for your service. In our previous example of Desktop Cleaning, maybe we can choose a unique code such as `DESK_CLEAN`. Remember this code. Also, **please remember to replace the $HOVER_SERVICE_NAME, $NAME_SERVICE_NAME,** and **$PRICE_SERVICE_NAME** with the appropriate variables. 
 
 **Step 3.**  
+In **js/functions.js**, we are finally going to be adding the table. At this time, we have to decide if this new service falls under an already existing category (VM, Storage, Consultation, Physical Administration, Cloud Compute?). If yes, then when the new service is added to the estimate, it will be added under one of those categories. If no, then a new category has to be created.  
+Like we did in index.php, we are going to be adding new service prices and names. At the top of the file, locate
+
+**Step 4.**
+In **js/functions.js**, please find all of these fields at the top of the file and add the price and the service name. 
