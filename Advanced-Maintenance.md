@@ -102,7 +102,13 @@ At this time, we have to decide if this new service falls under an already exist
 </table>
 ```  
 Remember to replace the $NAME_SERVICE_NAME with the appropriate variable names. (There are two)  
-ALSO, **VERY IMPORTANT**, please replace the ****unique-table**** with a unique table name. This unique table name **MUST** end in -table. An example of li
+ALSO, **VERY IMPORTANT**, please replace the ****unique-table**** with a unique table name. This unique table name **MUST** end in -table. An example of approved names:  
+
+| **unique-table** | **unique-table-totals** | **unique-table-sub-total** |
+| ---------------- | ----------------------- | -------------------------- |
+| desk-clean-table | desk-clean-table-totals | desk-clean-table-sub-total |
+| cl-compute-table | cl-compute-table-totals | cl-compute-table-sub-total |
+| vm-table         | vm-table-totals         | vm-table-sub-total         |
 
 **Step 4.**
 In **js/functions.js**, find the price and service names at the top of the file. Add the new service's price and name to these lists. 
@@ -136,11 +142,18 @@ If the new service does not belong to an existing category, then add a new case 
 ```
 /* Desktop Cleaning Table */
 case 'DESK_CLEAN':
-    var table = document.getElementById('
+    var table = document.getElementById('****unique-id-table****);
+    var totals = document.getElementById('****unique-id-totals***');
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
+```
 **Step 5.**
 Okay, now we are at the trickiest part. Scroll all the way down to the last product added in the addProduct() function. You should add your code immediately above the line that says `/* END ADDPRODUCT FUNCTION */`. Add the following code: 
 ```
 else if (SERVICE_ID) {
 }
 ```
-Remember the SERVICE_ID we made up? 
+Remember the SERVICE_ID we made up? You are going to be putting in here. All of your code should go within these brackets. 
+*
+
+**Step 6.**  
+Let's decide what we want first. 
