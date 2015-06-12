@@ -168,13 +168,111 @@ So every single product in this estimator has the same basic structure and it lo
 | (Remove Button) | Name of Service | Description Box |
 | --------------- | --------------- | --------------- |
 
-| Options |
-| ------- |
+| (Empty Cell) | Options |
+| ------------ | ------- |
 
-| Specifications |
-| -------------- | 
+| (Empty Cell) | Specifications |
+| ------------ | -------------- | 
 
-| Item | Price | Qty | Cost |
-| ---- | ----- | --- | ---- |
+| (Empty Cell) | Item | Price | Qty | Cost |
+| ------------ | ---- | ----- | --- | ---- |
 
-We are going to try to recreate this. With our specific 
+Notice that in the 0th column, there is always an empty cell. This is because we have taken up column space for a Remove button, but we only ever have one remove button. So for the rest of the table besides the remove button, there is an empty cell. We will talk more about this later. 
+
+### Template for adding a new service
+```
+var row = table.insertRow(rowCount);
+
+var cell = row.insertCell(0);
+var remove = document.createElement("button");
+remove.appendChild(document.createTextNode("-"));
+cell.appendChild(remove);
+cell.setAttribute("colspan", "1");
+remove.className = "remove-button";
+remove.setAttribute("value", "-");
+remove.setAttribute("rownumber", "row" + service_num);
+remove.setAttribute("title", "Remove Service");
+remove.setAttribute("onclick", "removeProduct(this.getAttribute('rownumber'), ROWS_SERVICE_NAME, 'SERVICE_ID')");
+
+var cell = row1.insertCell(1);
+cell.appendChild(document.createTextNode(NAME_SERVICE_NAME));
+cell.setAttribute("colspan", "1");
+cell.className = "service-title";
+
+cell = row.insertCell(2);
+var description_box = document.createElement("textarea");
+description_box.setAttribute("colspan", "3");
+description_box.id = "description" + service_num;
+description_box.setAttribute("num", service_num);
+description_box.setAttribute("name", " ");
+description_box.setAttribute("onchange", "changeDescription(this.getAttribute('num'), this.value)");
+description_box.setAttribute("rows", "5");
+description_box.setAttribute("cols", "30");
+cell.appendChild(description_box);
+document.getElementById("description" + service_num).innerHTML = "Enter a description here";
+cell.setAttribute("colspan", "2");
+
+/* This row is for options... if there are no options, do not include this... delete up until the comment that tells you to stop deleting */
+var row = table.insertRow(++rowCount);
+var cell = row.insertCell(0);
+cell.setAttribute("colspan", "1");
+
+var cell = row.insertCell(1);
+cell.setAttribute("style", "font-weight: bold");
+cell.appendChild(document.createTextNode("Options"));
+cell.setAttribute("colspan", "1");
+
+var row = table.insertRow(++rowCount);
+var cell = row.insertCell(0);
+cell.setAttribute("colspan", "1");
+
+var cell = row.insertCell(1);
+cell.appendChild(document.createTextNode("\u00a0\u00a0\u00a0\u00a0Sample Option:"));
+
+/* uncomment this code if you want a dropdown menu
+var cell = row.insertCell(2);
+var dropdown = document.createEelment("select");
+dropdown.id = "dropdown" + service_num;
+dropdown.setAttribute("name", "dropdown" + service_num);
+dropdown.setAttribute("value", "Default Option");
+dropdown.setAttribute("title", "Description of your dropdown goes here");
+dropdown.setAttribute("optionval", service_num);
+dropdown.setAttribute("onchange", "changeValue(this.id, document.getElementById(this.id).value, service_num)");
+
+
+// copy and paste the following 3 lines as many times as needed for all of your options.
+option = new Option("Option 1", "Option 1", false, false);
+option.id = "Option1" + service_num;
+dropdown.appendChild(option);
+
+cell.appendChild(dropdown);
+cell.setAttribute("colspan", "2");
+
+*/ // end of dropdown
+
+/* Delete until here if the product does not have any options. */
+
+// NOTE TO SELF ADD SPECIFICATIONS
+```
+#### How to create a row
+So every table has rows, columns, and cells. First thing when we're building our table is to create a row. The first time we create a row, we must put in this code: 
+```
+var row = table.insertRow(rowCount);
+```
+We have already previously defined table and rowCount, so don't worry about that. Every subsequent time we create a row, we must put in this code: 
+```
+var row = table.insertRow(++rowCount);
+```
+Notice we are just incrementing the rowCount by one. This is necessary because we need to keep track of the number of rows there are in the table. 
+
+#### How to create a cell
+After we create a row, we would want to fill it with cells. To do this, we type in the following code: 
+```
+var cell = row.insertCell(0);
+```
+0 refers to the first column. Everything is 0-index based, so 0 = first, 1 = second... To make things easier, I will now refer to things as the 0th row, the 1st row, 2nd row, etc... Just remember that everything is 0 based!
+
+As mentioned before, except for the remove button, the 0th column is always going to be empty. So, it would help to just copy and paste the following piece of code every time you create a new row.
+
+#### How to create a text element
+In some cells, we would like to just show text. For example, the name of the service, the "Options" header, or the "Specifications" header. Let's create the Options Header. 
