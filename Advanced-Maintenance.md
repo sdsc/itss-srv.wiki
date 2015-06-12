@@ -102,7 +102,7 @@ At this time, we have to decide if this new service falls under an already exist
 </table>
 ```  
 Remember to replace the $NAME_SERVICE_NAME with the appropriate variable names. (There are two)  
-ALSO, **VERY IMPORTANT**, please replace the ****unique-table**** with a unique table name. This unique table name **MUST** end in -table. An example of approved names:  
+ALSO, **VERY IMPORTANT**, please replace the ****unique-table**** with a unique table name. This unique table name **MUST** end in -table. An example of what these names should look like:
 
 | **unique-table** | **unique-table-totals** | **unique-table-sub-total** |
 | ---------------- | ----------------------- | -------------------------- |
@@ -111,7 +111,9 @@ ALSO, **VERY IMPORTANT**, please replace the ****unique-table**** with a unique 
 | vm-table         | vm-table-totals         | vm-table-sub-total         |
 
 **Step 4.**
-In **js/functions.js**, find the price and service names at the top of the file. Add the new service's price and name to these lists. 
+In **js/functions.js**, find the prices at the top of the file. Add the new service's price to these lists. It should look similar to when we added prices in the index.php file except the syntax is a little bit different. 
+
+`var PRICE_SERVICE_NAME = 99.99; // syntax for adding new price`
 
 **Step 5.**  
 In **js/functions.js**, we are finally going to be adding the table. If you added a new table for a new category in Step 3, then refer to Example A. If you did not, then refer to Example B.
@@ -127,7 +129,19 @@ switch (id) {
 }
 ```
 
-Example A - New service requires need new 
+_Example A - New category_
+
+If the new service does not belong to an existing category, then add a new case like so:  
+```
+/* Desktop Cleaning Table */
+case 'DESK_CLEAN':
+    var table = document.getElementById('****unique-id-table****);
+    var totals = document.getElementById('****unique-id-totals***');
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
+```
+
+_Example B - Existing category_
+
 If the new service belongs to an existing category, like Physical Administration for example, then we will add it like so: 
 ```
 /* Physical Administration Table */
@@ -138,14 +152,8 @@ case 'DESK_CLEAN':
     break;
 ```  
 
-If the new service does not belong to an existing category, then add a new case like so:  
-```
-/* Desktop Cleaning Table */
-case 'DESK_CLEAN':
-    var table = document.getElementById('****unique-id-table****);
-    var totals = document.getElementById('****unique-id-totals***');
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
-```
+_What's the difference between the two?_ The difference between Exhibit A and Exhibit B is the stacking of the cases. As you can see in Exhibit A, which is a completely new category, it is a standalone case. In Exhibit B, which belongs to an existing category, we appended it to an existing case; therefore, it shares the same table name as the existing category. This makes sense because we did not create a new table for the existing category.
+
 **Step 5.**
 Okay, now we are at the trickiest part. Scroll all the way down to the last product added in the addProduct() function. You should add your code immediately above the line that says `/* END ADDPRODUCT FUNCTION */`. Add the following code: 
 ```
@@ -153,12 +161,20 @@ else if (SERVICE_ID) {
 }
 ```
 Remember the SERVICE_ID we made up? You are going to be putting in here. All of your code should go within these brackets. 
-*
 
 **Step 6.**  
 So every single product in this estimator has the same basic structure and it looks like this:  
-| (-) | Name of service | Description box |
--------------------------------------------
-| | Options | (List of Options) |
-| | Specifications | (List of Specifications | Price | Subtotal
-| | Subtotal | 
+
+| (Remove Button) | Name of Service | Description Box |
+| --------------- | --------------- | --------------- |
+
+| Options |
+| ------- |
+
+| Specifications |
+| -------------- | 
+
+| Item | Price | Qty | Cost |
+| ---- | ----- | --- | ---- |
+
+We are going to try to recreate this. With our specific 
