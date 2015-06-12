@@ -157,7 +157,8 @@ Remember the SERVICE_ID we made up? You are going to be putting in here. All of 
 
 **Step 6.**  
 So every single product in this estimator has the same basic structure and it looks like this:  
-| (-) | Name of sertvice | Description box |
+| (-) | Name of service | Description box |
+-------------------------------------------
 | | Options | (List of Options) |
 | | Specifications | (List of Specifications | Price | Subtotal
 | | Subtotal | 
