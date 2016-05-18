@@ -34,6 +34,13 @@ itss-srv/
 * **js/functions.js** - contains all the price constants, row constants, and functions used for calculating the estimated costs for different use cases. _Need to edit this if you are changing prices or adding a new service._
 * **js/addproduct.js** - handles adding services and calculating the estimated costs. _Need to edit this if you are changing prices or adding a new service._
 * **tcpdf/pdf/generatepdf.php** - generates the PDF. Also in charge of creating the "contract" page after the estimates. _Edit this file to change the contract page._
+* **tcpdf/pdf/generateestimate.php** - generates the estimate. Same as generatepdf.php except doesn't include the Exhibit A.
+
+###Function Descriptions
+Below are the descriptions for the important functions used specifically for adding products and estimation functionalities. 
+**js/functions.js**
+-------------------
+* **getEstimate** - 
 
 ###How do I add a new service?
 Adding a new service is undoubtedly the most difficult part of this web tool. There are multiple files to edit, and there are so many different variations about the type of information each holds. The best way to navigate adding a new product would be to do it **carefully** and **methodically.** **Save a previous working version of the code before proceeding.**
