@@ -3,6 +3,7 @@
 * File Descriptions
 * Function Descriptions
 * Function Call Stack for Use Cases
+* Naming Conventions for id, class, and indexing
 * How to Add New Service
 
 
@@ -58,9 +59,29 @@ Below are the descriptions for the important functions used specifically for add
  * rowNum - the index of the row to delete
  * deleteNum - the number of rows to delete
  * category - the category of the service
+* **changeUnits**
 
-
-
+**js/addproduct.js** 
+* **addTitleOptions** - This is a helper function for addProduct which will generate the title, description box,
+    option rows (affiliation and/or OS), and the two specifications rows (one with just "Specifications" 
+    and the other with Item/Price/Qty/Cost as cells)
+ * table
+ * title
+ * rowsStrig
+ * category
+**addItemLine - This is a helper function for addProduct which will generate one single line for the item nam, price, qty fields, and subtotal/cost. 
+ * table - the table
+ * item_name - Item name as a string
+ * price - Price as a decimal, without prefixes and suffixes
+ * The prefix used for all id's
+ * vm_num which is the number assigned to the entire service
+ * item_num which is the number assigned to the item within the service
+ * Tooltip for the input field for qty as a String
+ * Type which is used for populating getEstimate parameters
+ * Units suffix for price as a string, including the "/"
+                10 - Unit (static) displayed next to price
+                11 - Unit (static) displayed next to input field in qty 
+                12 - boolean for displaying the dropdown menu next to qty to change units (TB and GB)
 ###How do I add a new service?
 Adding a new service is undoubtedly the most difficult part of this web tool. There are multiple files to edit, and there are so many different variations about the type of information each holds. The best way to navigate adding a new product would be to do it **carefully** and **methodically.** **Save a previous working version of the code before proceeding.**
 
