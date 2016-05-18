@@ -42,12 +42,13 @@ Below are the descriptions for the important functions used specifically for add
 * **changePrices** - This function changes the prices of the services when the user changes affiliation (UC or External).
  * affiliation - either UC or external to change specific pricings
    price - array of prices per flavor/item
-* **getEstimate** - This function calculates the subtotals within one line item and populates the subtotal column at the farthest right.
+* **getEstimate** - This function calculates the subtotals within one line item and populates the subtotal column at the farthest right. 
  * type - the type of field (used in the function validate())
  * id - the id of the field
  * price - price of the product
  * dest - the id of the destination (furthest right cell/ subtotal) to output the result
  * category - which category this belongs to
+* **sub** - takes all elements with specified theclass name and then outputs it to a destination with the formula theclass + '-total'. theclass is either "sub" or theclass prefix (i.e. "vm-sub"). "sub" is used to subtotal within the service (all the totals in the right column) and outputs the result by the label "Monthly Total", else if theclass contains the service prefix, the result is outputted to the "Subtotal:" row located at the bottom of the item lines and is added to the category subtotal above the "Monthly Total" row (i.e. VM Services Total).
 
 ###How do I add a new service?
 Adding a new service is undoubtedly the most difficult part of this web tool. There are multiple files to edit, and there are so many different variations about the type of information each holds. The best way to navigate adding a new product would be to do it **carefully** and **methodically.** **Save a previous working version of the code before proceeding.**
