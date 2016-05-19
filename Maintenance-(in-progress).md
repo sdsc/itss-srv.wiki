@@ -2,7 +2,7 @@
 * File Structure
 * File Descriptions
 * Function Descriptions
-* Function Call Stack for Use Cases
+* Use Cases for Testing functionality
 * Naming Conventions for id, class, and indexing
 * How to Add New Service
 
@@ -90,6 +90,16 @@ Below are the descriptions for the important functions used specifically for add
  * id - type of product being added
  * Description: This function adds a product to the table. The rows are different
                 depending on the product.
+
+###Use Cases for Testing Functionality
+It is important to check for the main user cases, and every combination of the cases below. 
+
+* User adds a product and enters in quantity values in the text fields.
+* User adds a product, changes Affiliation, then enters quantity values.
+* User adds a product, enters values, changes units
+* User adds a product, changes Affiliation, enters values, changes units.
+etc.
+
 ###How do I add a new service?
 Adding a new service is undoubtedly the most difficult part of this web tool. There are multiple files to edit, and there are so many different variations about the type of information each holds. The best way to navigate adding a new product would be to do it **carefully** and **methodically.** **Save a previous working version of the code before proceeding.**
 
