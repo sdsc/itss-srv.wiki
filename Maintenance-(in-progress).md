@@ -65,23 +65,23 @@ Below are the descriptions for the important functions used specifically for add
 * **addTitleOptions** - This is a helper function for addProduct which will generate the title, description box,
     option rows (affiliation and/or OS), and the two specifications rows (one with just "Specifications" 
     and the other with Item/Price/Qty/Cost as cells)
- * table
- * title
- * rowsStrig
- * category
+ * table - the table
+ * title - the header title for the service
+ * rowsString - the string used to id the row for removeProduct
+ * category - the category used for removeProduct
 **addItemLine - This is a helper function for addProduct which will generate one single line for the item nam, price, qty fields, and subtotal/cost. 
  * table - the table
  * item_name - Item name as a string
  * price - Price as a decimal, without prefixes and suffixes
- * The prefix used for all id's
- * vm_num which is the number assigned to the entire service
- * item_num which is the number assigned to the item within the service
- * Tooltip for the input field for qty as a String
- * Type which is used for populating getEstimate parameters
- * Units suffix for price as a string, including the "/"
-                10 - Unit (static) displayed next to price
-                11 - Unit (static) displayed next to input field in qty 
-                12 - boolean for displaying the dropdown menu next to qty to change units (TB and GB)
+ * id - The prefix used for all id's
+ * vm_num - the number assigned to the entire service
+ * item_num - the number assigned to the item within the service
+ * tooltip - Tooltip for the input field for qty as a String
+ * typeEstimate - Type which is used for populating getEstimate parameters
+ * category - Units suffix for price as a string, including the "/"
+ * unit_per_price - Unit (static) displayed next to price
+ * default_unit - Unit (static) displayed next to input field in qty 
+ * TB_GB - boolean for displaying the dropdown menu next to qty to change units (TB and GB)
 ###How do I add a new service?
 Adding a new service is undoubtedly the most difficult part of this web tool. There are multiple files to edit, and there are so many different variations about the type of information each holds. The best way to navigate adding a new product would be to do it **carefully** and **methodically.** **Save a previous working version of the code before proceeding.**
 
