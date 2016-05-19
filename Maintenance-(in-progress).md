@@ -59,8 +59,11 @@ Below are the descriptions for the important functions used specifically for add
  * rowNum - the index of the row to delete
  * deleteNum - the number of rows to delete
  * category - the category of the service
-* **changeUnits**
-
+* **changeUnits** - toggles the TB or GB units and changes the prices accordingly, calls getEstimate to do the recalculating after the prices are adjusted to the right units
+ * vm_qty - the id prefix used for the 2nd cell/ quantity cell
+ * id - the entire id used to set the value
+ * item_num - the item_num
+ * category - category passed to getEstimate
 **js/addproduct.js** 
 * **addTitleOptions** - This is a helper function for addProduct which will generate the title, description box,
     option rows (affiliation and/or OS), and the two specifications rows (one with just "Specifications" 
@@ -82,6 +85,11 @@ Below are the descriptions for the important functions used specifically for add
  * unit_per_price - Unit (static) displayed next to price
  * default_unit - Unit (static) displayed next to input field in qty 
  * TB_GB - boolean for displaying the dropdown menu next to qty to change units (TB and GB)
+**addProduct** - This function adds a product to the table. The rows are different
+                depending on the product.
+ * id - type of product being added
+ * Description: This function adds a product to the table. The rows are different
+                depending on the product.
 ###How do I add a new service?
 Adding a new service is undoubtedly the most difficult part of this web tool. There are multiple files to edit, and there are so many different variations about the type of information each holds. The best way to navigate adding a new product would be to do it **carefully** and **methodically.** **Save a previous working version of the code before proceeding.**
 
