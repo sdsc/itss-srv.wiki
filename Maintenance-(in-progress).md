@@ -85,7 +85,7 @@ Below are the descriptions for the important functions used specifically for add
  * unit_per_price - Unit (static) displayed next to price
  * default_unit - Unit (static) displayed next to input field in qty 
  * TB_GB - boolean for displaying the dropdown menu next to qty to change units (TB and GB)
-**addProduct** - This function adds a product to the table. The rows are different
+**addProduct - This function adds a product to the table. The rows are different
                 depending on the product.
  * id - type of product being added
  * Description: This function adds a product to the table. The rows are different
