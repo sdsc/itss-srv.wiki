@@ -39,7 +39,9 @@ itss-srv/
 
 ###Function Descriptions
 Below are the descriptions for the important functions used specifically for adding products and estimation functionalities. 
+
 **js/functions.js**
+
 * **changePrices** - This function changes the prices of the services when the user changes affiliation (UC or External).
  * affiliation - either UC or external to change specific pricings
    price - array of prices per flavor/item
@@ -64,7 +66,9 @@ Below are the descriptions for the important functions used specifically for add
  * id - the entire id used to set the value
  * item_num - the item_num
  * category - category passed to getEstimate
+
 **js/addproduct.js** 
+
 * **addTitleOptions** - This is a helper function for addProduct which will generate the title, description box,
     option rows (affiliation and/or OS), and the two specifications rows (one with just "Specifications" 
     and the other with Item/Price/Qty/Cost as cells)
