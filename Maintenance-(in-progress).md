@@ -109,13 +109,10 @@ etc.
 Below is the naming rules for items within each service. Refer to the function addLineItem to see how it is used and how you should call to this function to add items in addProduct.
 
 **lineitem.id = id_prefix + "-price/qty/sub" + vm_num + (++item_num);**
-**example for Base Item in Standard VM: id="st-vm-price11"**
+example for Base Item in Standard VM: id="st-vm-price11"
 
 * The id_prefix refers to the type of service it is, for example "hs-vm" or "pa" for physical administration.
 * The second string is either "-price" or "-qty" or "-sub". It is important to note that this refers to different columns with a single line item. 
 * vm_num refers to which service was just added. This is an index that is incremented every time addProduct is called. For example, if Standard VM and High Security VM services were added in this specific order, then the vm_nums are 1 and 2 respectfully.
 * item_num refers to which item in the grid. This is an index that is incremented for each line item. Increment this every time you pass item_num to addLineItem.
 
-
-
-###How to Add New Service
