@@ -106,8 +106,10 @@ etc.
 
 ###Naming Conventions for id, class, and indexing
 
-** Below is the naming rules for items within each service. Refer to the function addLineItem to see how it is used and how you should call to this function to add items in addProduct.
-lineitem.id = id_prefix + "-price/qty/sub" + vm_num + (++item_num);
+Below is the naming rules for items within each service. Refer to the function addLineItem to see how it is used and how you should call to this function to add items in addProduct.
+
+**lineitem.id = id_prefix + "-price/qty/sub" + vm_num + (++item_num);**
+**example for Base Item in Standard VM: id="st-vm-price11"**
 
 * The id_prefix refers to the type of service it is, for example "hs-vm" or "pa" for physical administration.
 * The second string is either "-price" or "-qty" or "-sub". It is important to note that this refers to different columns with a single line item. 
