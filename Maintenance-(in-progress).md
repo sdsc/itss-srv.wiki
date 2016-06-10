@@ -106,8 +106,8 @@ etc.
 
 ###Naming Conventions for id, class, and indexing
 
-* Line Items - For items within each service, the unique id is as follows
-lineitem.id = id_prefix + vm_num + (++item_num);
+** Line Items - For items within each service, the unique id is as follows
+* lineitem.id = id_prefix + vm_num + (++item_num);
 
 
 
