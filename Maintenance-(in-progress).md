@@ -106,9 +106,10 @@ etc.
 
 ###Naming Conventions for id, class, and indexing
 
-** Line Items** - For items within each service, the unique id is as follows
-* lineitem.id = id_prefix + vm_num + (++item_num);
-
+**For items within each service, the unique id is as follows
+lineitem.id = id_prefix + "-price/qty/sub" + vm_num + (++item_num);
+*The id_prefix refers to the type of service it is, for example "hs-vm" or "pa" for physical administration.
+*The second string is either "-price" or "-qty" or "-sub". It is important to note that this refers to different columns with a single line item. This
 
 
 
