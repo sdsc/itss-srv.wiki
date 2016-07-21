@@ -9,7 +9,7 @@
    * For Unix-Based OS: SSH is builtin the Terminal
 * **Git**: 
    * Windows: Git Bash or GitHub Windows Desktop App. 
-   * MacOS:  Install git using HomeBrew or use Github Desktop App.
+   * MacOS:  Install git using [HomeBrew](http://brew.sh/) with `brew install git` or use Github Desktop App.
    * Linux: Install git using "sudo apt-get install git"
 
 **Cloning Repo**
