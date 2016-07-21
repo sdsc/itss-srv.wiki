@@ -52,5 +52,23 @@
 **Using Git**
  * Using GitHub Desktop
    * Placeholder
- * Using Command Line Git or Git Bash (Windows)
+ * Using Command Line Git or Git Bash
+   * Open a terminal or Git Bash, navigate to repo
+   * Create a development branch if it does not exist otherwise use existing development branch
+     * Create a new branch, `git checkout -b <branch name>`
+     * Switch to existing branch `git checkout <branch name>`
+     * Creating multiple dev branches is useful when working with multiple people, each feature or fix can get a branch
+   * Use the development branch to work changes for the tool.
+     * Commit changes (i.e save changes), use `git add <files>` then `git commit -m <message>`
+   * When done working on changes (Fixed bugs or new features), push files
+     * Push changes using, use `git push -u origin <branch>`
+   * Merge branch into Master
+     * Add the changes to the Master Branch
+     * If not currently on Master, checkout master.
+     * Make your Maser branch is up to date, by doing `git pull`
+     * Merge changes, do `git merge <branch> `
+       * You may get merge conflicts when doing this
+         * To Fix, open the conflicted files, find the merge conflicts.
+         * Edit the file so that it has the changes you want.
+    
  
