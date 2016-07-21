@@ -18,12 +18,15 @@
   * Click on the plus icon and select clone
   * Then select itss-srv, and click "clone itss-srv"
   * Finally, choose directory to clone repo. 
-* **Using Command-Line Git**
+* **Using Command-Line Git (SSH)**
   * Create and Add SSH Keys to your GitHub Account
-  * See https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/ for Creating keys
-  * See https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/ for adding keys to GitHub account
+  * See [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) for Creating keys
+  * See [here]( https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) for adding keys to GitHub account
   * Once the ssh-keys are setup
-    * Windows: Open Git Bash, and enter git clone git@github.com:sdsc/itss-srv.git
-    * Mac/Linux: Open terminal, and enter git clone git@github.com:sdsc/itss-srv.git
+    * Windows: Open Git Bash, and enter `git clone git@github.com:sdsc/itss-srv.git`
+    * Mac/Linux: Open terminal, and enter `git clone git@github.com:sdsc/itss-srv.git` 
 
-**Setting Up XAMMP** 
+**Setting Up XAMMP**
+ * Open XAMMP Control Panel
+ * Change the Document Root the the GitHub Repo
+   * 
