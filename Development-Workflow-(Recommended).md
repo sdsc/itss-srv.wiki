@@ -40,6 +40,8 @@
 
 **Setting Up and Using XAMMP**
  * Open XAMMP Control Panel
+ * Start XAMMP by clicking `Start` button
+   * **NOTE** If you have Skype installed, you need to disable the use of Port 80 and 443 in the Skype settings
  * Change the Document Root the the GitHub Repo
    * Click on Config and select httpd.conf
    * Find and Replace
