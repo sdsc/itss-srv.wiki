@@ -61,7 +61,7 @@
      * Switch to existing branch `git checkout <branch name>`
      * Creating multiple dev branches is useful when working with multiple people, each feature or fix can get a branch
    * Use the development branch to work changes for the tool.
-     * Commit changes (i.e save changes), use `git add <files>` then `git commit -m <message>`
+     * Commit changes (i.e save changes), add modified files using `git add <files>` then `git commit -m <message>`
    * When done working on changes (Fixed bugs or new features), push files
      * Push changes using, use `git push -u origin <branch>`
    * Merge branch into Master
