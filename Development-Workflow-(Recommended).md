@@ -3,7 +3,7 @@
 **Recommended Software Tools**
 * **Text Editor**: Sublime Text, Atom or anyone you like
 * **XAMPP** : For local development
-* **FTP Client**: WinSCP or CyberDuck
+* **FTP Client**: WinSCP or CyberDuck, used for Uploadind Files to Holonet Server
 * **SSH Client**: 
    * For Windows: MobaXterm or Putty
    * For Unix-Based OS: SSH is builtin the Terminal
