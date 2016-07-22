@@ -72,5 +72,8 @@
        * You may get merge conflicts when doing this
          * To Fix, open the conflicted files, find the merge conflicts.
          * Edit the file so that it has the changes you want.
-    
- 
+
+**Send Changes to Holonet (Updating Tool with Fixes/Features)**
+ * Open a FTP Client
+ * Connect to hololnet.sdsc.edu with your login information
+ * Navigate to /var/www/Services and upload the files that have been updated 
