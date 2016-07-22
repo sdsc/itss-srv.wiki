@@ -46,7 +46,7 @@
    * Click on Config and select httpd.conf
    * Find and Replace
      * Windows: `C:/Users/<user>/Documents/htdocs` to `C:/Users/<user>/<location of repo>`, you should have to do this twice
-     * Mac/Linux: Coming Soon
+     * Mac/Linux: Placeholder
  * To use XAMMP, on the control panel click on start
    * Then click on admin, after the Apache server has started, should take you the homepage of the Service Tool
    * Alternatively, visiting `localhost` on a web browser will do the same as the admin button 
