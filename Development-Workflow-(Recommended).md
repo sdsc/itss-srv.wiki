@@ -42,7 +42,7 @@
  * Open XAMMP Control Panel
  * Start XAMMP by clicking `Start` button
    * **NOTE** If you have Skype installed, you need to disable the use of Port 80 and 443 in the Skype settings
- * Change the Document Root the the GitHub Repo
+ * Change the Document Root to the GitHub Repo
    * Click on Config and select httpd.conf
    * Find and Replace
      * Windows: `C:/Users/<user>/Documents/htdocs` to `C:/Users/<user>/<location of repo>`, you should have to do this twice
@@ -51,9 +51,7 @@
    * Then click on admin, after the Apache server has started, should take you the homepage of the Service Tool
    * Alternatively, visiting `localhost` on a web browser will do the same as the admin button 
 
-**Using Git**
- * Using GitHub Desktop
-   * Placeholder
+**Using Git (If you know how feel free to skip this part)**
  * Using Command Line Git or Git Bash
    * Open a terminal or Git Bash, navigate to repo
    * Create a development branch if it does not exist otherwise use existing development branch
