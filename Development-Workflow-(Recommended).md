@@ -22,7 +22,6 @@
       * (Recommended) Install git using [HomeBrew](http://brew.sh/) with `brew install git` 
       * Use [GitHub Desktop App](https://desktop.github.com/).
       * Download [Git](https://git-scm.com/downloads)
-   * Linux: Install git using "sudo apt-get install git"
 
 **Cloning Repo**
 * **Using GitHub Desktop (Easiest)**
