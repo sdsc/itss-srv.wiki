@@ -75,5 +75,7 @@
 
 **Send Changes to Holonet (Updating Tool with Fixes/Features)**
  * Open a FTP Client
+   * Alternatively you can SSH into Holonet and SCP the files over the server
  * Connect to hololnet.sdsc.edu with your login information
  * Navigate to /var/www/Services and upload the files that have been updated 
+ * **Note:** You may need to delete the existing files first on the server before you can upload the updated files
