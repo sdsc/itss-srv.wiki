@@ -5,7 +5,7 @@
    * [Sublime Text](https://www.sublimetext.com/3)
    * [Atom](https://atom.io/)
    * Any Other Text Editor like (Vim or Emacs)
-* **[XAMPP](https://www.apachefriends.org/index.html)** : For local development
+* **[XAMPP](https://www.apachefriends.org/index.html)** or **[MAMP](https://www.mamp.info/en/)** : For local development
 * **FTP Client**: 
    * [WinSCP](https://winscp.net/eng/download.php)
    * [CyberDuck](https://cyberduck.io/?l=en)
