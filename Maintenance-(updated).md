@@ -25,6 +25,12 @@ itss-srv/
     └── pdf
         └── generatepdf.php
         └── generateestimate.php
+        └── saveForm.php
+        └── loadForm.php
+        └── clearForm.php
+        └── getForms.php
+
+
 
 
 ```
@@ -36,7 +42,11 @@ itss-srv/
 * **js/addproduct.js** - handles adding services and calculating the estimated costs. _Need to edit this if you are changing prices or adding a new service._
 * **tcpdf/pdf/generatepdf.php** - generates the PDF. Also in charge of creating the "contract" page after the estimates. _Edit this file to change the contract page._
 * **tcpdf/pdf/generateestimate.php** - generates the estimate. Same as generatepdf.php except doesn't include the Exhibit A.
-
+* **tcpdf/pdf/saveForm.php** - Allows the user to enter save a custom Form with a user specified name. The form is saved to a file.
+* **tcpdf/pdf/loadForm.php** - Allows the user to load a previously saved form through a dropdown menu.
+* **tcpdf/pdf/clearForm.php** - Allows the user to remove any previously stored saved forms.
+* **tcpdf/pdf/getForms.php** - retrieves the saved forms to populate the dropdown menus. 
+ 
 ###Function Descriptions
 Below are the descriptions for the important functions used specifically for adding products and estimation functionalities. 
 
@@ -66,6 +76,9 @@ Below are the descriptions for the important functions used specifically for add
  * id - the entire id used to set the value
  * item_num - the item_num
  * category - category passed to getEstimate
+* **headerInfo** - This function allows user input for Customer name and author for the generated Estimate PDF
+ * id - the identifier of the Created by or Created for input box
+
 
 **js/addproduct.js** 
 
