@@ -1,4 +1,4 @@
-##Table of Contents
+## Table of Contents
 * File Structure
 * File Descriptions
 * Function Descriptions
@@ -7,7 +7,7 @@
 
 
 
-###File structure
+### File structure
 In order to properly edit and maintain this web tool, it is important to understand the file structure and which files should be edited. Below is a file tree of all significant files in the web tool. Files that are irrelevant or should not be edited are omitted.
 
 ```
@@ -34,7 +34,7 @@ itss-srv/
 
 
 ```
-###File Descriptions
+### File Descriptions
 * **index.php** - displays the logo, the services on the left hand side of the screen, and the buttons for saving, loading, and generating an estimate. _Need to edit if you are changing prices or adding a new service._
 * **css/global.css** - contains the style for the web tool. _May need to edit if you would like to change the color scheme or the way certain things look._
 * **js/begin.js** - contains the code that is initialized at the very beginning. This includes code for the save/load buttons, initial subtotaling, and preventing automatic form submission when the Enter key is pressed. 
