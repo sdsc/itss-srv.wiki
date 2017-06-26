@@ -47,7 +47,7 @@ itss-srv/
 * **tcpdf/pdf/clearForm.php** - Allows the user to remove any previously stored saved forms.
 * **tcpdf/pdf/getForms.php** - retrieves the saved forms to populate the dropdown menus. 
  
-###Function Descriptions
+### Function Descriptions
 Below are the descriptions for the important functions used specifically for adding products and estimation functionalities. 
 
 **js/functions.js**
@@ -108,7 +108,7 @@ Below are the descriptions for the important functions used specifically for add
  * Description: This function adds a product to the table. The rows are different
                 depending on the product.
 
-###Use Cases for Testing Functionality
+### Use Cases for Testing Functionality
 It is important to check for the main user cases, and every combination of the cases below. 
 
 * User adds a product and enters in quantity values in the text fields.
@@ -117,7 +117,7 @@ It is important to check for the main user cases, and every combination of the c
 * User adds a product, changes Affiliation, enters values, changes units.
 etc.
 
-###Naming Conventions for id, class, and indexing
+### Naming Conventions for id, class, and indexing
 
 Below is the naming rules for items within each service. Refer to the function addLineItem to see how it is used and how you should call to this function to add items in addProduct.
 
